@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1096761231842",
+    "project_id": "loginflutter-b13c6",
+    "storage_bucket": "loginflutter-b13c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096761231842:android:65dc3648e3acce0bc591bb",
+        "android_client_info": {
+          "package_name": "com.LoginFlutter.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1096761231842-2dsf4pqb9f04pr50k7ihnkfopucike1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaNNFMa9EZl4863gEWXszygUgxux-mRdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1096761231842-2dsf4pqb9f04pr50k7ihnkfopucike1q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096761231842:android:ef9b819943499a88c591bb",
+        "android_client_info": {
+          "package_name": "com.example.firebase_login_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1096761231842-2dsf4pqb9f04pr50k7ihnkfopucike1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaNNFMa9EZl4863gEWXszygUgxux-mRdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1096761231842-2dsf4pqb9f04pr50k7ihnkfopucike1q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
